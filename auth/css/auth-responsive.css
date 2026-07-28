@@ -1,0 +1,26 @@
+@media (max-width: 1080px){
+    .container{
+        flex-wrap: wrap;
+    }
+    .auth-text{
+        justify-content: center;
+        padding-left: 0;
+    }
+    .hero-content{
+        text-align: center;
+    }
+    .hero-content p{
+        padding: 0;
+        max-width: none;
+        min-width: 400px;
+    }
+    .hero-image{
+        margin: 0 auto;
+    }
+    .hero-image img{
+        width: 260px;
+    }
+    .form{
+        /* width: calc(100% + 360px); */
+    }
+}

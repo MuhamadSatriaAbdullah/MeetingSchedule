@@ -1,0 +1,113 @@
+.form{
+  background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-self: center;
+  width: 460px;
+  height: auto;
+  border-radius: var(--radius-lg);
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-xl);
+  padding-left: var(--space-3xl);
+  padding-right: var(--space-3xl);
+}
+
+.form-field {
+  padding-top: var(--space-md);
+}
+
+.form-field label {
+  font-size: var(--font-size-md);
+}
+
+.form-field input {
+  height: 46px;
+  padding: var(--space-md);
+}
+
+.input-wrap input {
+  height: 46px;
+  padding-left: 42px;
+  padding-right: 42px;
+}
+
+.input-icon {
+  left: 14px;
+  width: 18px;
+  height: 18px;
+}
+
+.toggle-pass {
+  right: 14px;
+}
+
+.btn-login-form {
+  margin-top: var(--space-lg);
+  height: 46px;
+}
+
+.auth-field {
+  padding-top: var(--space-md);
+}
+
+/* field verification + tombol Send */
+.input-wrap-verify {
+  display: flex;
+}
+
+.input-wrap-verify input {
+  padding-left: var(--space-lg);
+  padding-right: var(--space-lg);
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+
+.btn-send-verify {
+  flex-shrink: 0;
+  width: 76px;
+  height: 46px;
+  border: none;
+  border-top-right-radius: var(--radius-lg);
+  border-bottom-right-radius: var(--radius-lg);
+  background: var(--bg-dark);
+  color: var(--text-light);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-send-verify:hover {
+  opacity: 0.9;
+}
+
+.btn-send-verify:disabled {
+  background: var(--border-input-color);
+  cursor: not-allowed;
+}
+
+/* checkbox dengan label panjang (Terms & Conditions) */
+.auth-checkbox {
+  align-items: flex-start;
+  font-size: 12px;
+  padding-top: var(--space-xs);
+}
+
+.auth-checkbox input[type="checkbox"] {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.auth-checkbox label {
+  line-height: 1.5;
+}
+
+.auth-checkbox label a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-checkbox label a:hover {
+  text-decoration: underline;
+}

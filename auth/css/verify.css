@@ -1,0 +1,107 @@
+.verify-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.verify-card{
+
+    width:420px;
+
+    background:var(--bg-card);
+
+    padding:40px;
+
+    border-radius:var(--radius-lg);
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+.verify-card svg{
+
+    width:70px;
+
+    margin-bottom:20px;
+
+}
+
+.verify-card h1{
+
+    margin-bottom:12px;
+
+}
+
+.verify-card p{
+
+    margin-bottom:30px;
+
+    color:var(--text-secondary);
+
+}
+
+.code-boxes{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-bottom:30px;
+
+}
+
+.code-input{
+
+    width:52px;
+
+    height:58px;
+
+    border-radius:12px;
+
+    border:2px solid var(--border-input-color);
+
+    font-size:26px;
+
+    text-align:center;
+
+    outline:none;
+
+    transition:.2s;
+
+}
+
+.code-input:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(109,74,255,.15);
+
+}
+
+.resend{
+
+    margin-top:25px;
+
+    font-size:14px;
+
+}
+
+.resend a{
+
+    color:var(--primary);
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}

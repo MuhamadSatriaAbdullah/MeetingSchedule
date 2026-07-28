@@ -1,0 +1,157 @@
+.gradient {
+  background: radial-gradient(circle, var(--primary) 0%, rgba(44, 39, 65, 0.6) 35%, rgba(109, 74, 255, 0.2) 60%, rgba(109, 74, 255, 0) 80%);
+  position: absolute;
+  width: 1200px;
+  height: 100vh;
+  left: -700px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  z-index: 0;
+  filter: blur(150px);
+  opacity: 0.9;
+}
+
+.log-text {
+  display: flex;
+  align-items: center;
+  min-width: 500px;
+  width: auto;
+  padding: 0 0 0 0;
+  box-sizing: border-box;
+}
+
+.left-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* logo */
+.logo {
+  display: flex;
+  align-self: self-start;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+}
+
+.logo img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.logo h3 {
+  color: var(--text-light);
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  margin: 0;
+  line-height: 1;
+}
+
+/* hero content */
+.hero-content {
+  position: relative;
+  text-align: left;
+  width: 100%;
+  /* padding-bottom: var(--space-full); */
+}
+
+.hero-content h1 {
+  color: var(--text-light);
+  padding-bottom: var(--space-xl);
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  line-height: 1.1;
+}
+
+.hero-content h1 span {
+  color: var(--primary);
+}
+
+.hero-content h2 {
+  color: var(--primary);
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 14px;
+}
+
+.hero-content p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 36px;
+  max-width: 400px;
+}
+
+.hero-image {
+  position: relative;
+  width: fit-content;
+  margin: 0;
+}
+
+.hero-image img {
+  width: 180px;
+  position: relative;
+  z-index: 2;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.orbit-1 {
+  width: 200px;
+  height: 200px;
+}
+
+.orbit-2 {
+  width: 280px;
+  height: 280px;
+}
+
+.orbit-3 {
+  width: 360px;
+  height: 360px;
+}
+
+/* stars */
+.star {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.6);
+  z-index: 3;
+}
+
+.star-1 {
+  top: 10px;
+  right: -20px;
+  font-size: 18px;
+}
+
+.star-2 {
+  top: 80px;
+  left: -40px;
+  font-size: 13px;
+}
+
+.star-3 {
+  bottom: 50px;
+  right: -50px;
+  font-size: 14px;
+}
+
+.star-4 {
+  bottom: 10px;
+  left: -30px;
+  font-size: 11px;
+}

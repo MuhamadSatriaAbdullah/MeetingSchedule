@@ -1,0 +1,196 @@
+*{
+    /* border: 1px solid rgba(255, 0, 0, 0.489); */
+}
+body{
+    background: url(../../assets/images/Auth-bg.png);
+}
+.container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height: 100vh;
+    gap:0px;
+    padding:0 var(--space-lg);
+}
+.auth-container{
+    min-height:100vh;
+    max-width:1400px;
+    margin:0 auto;
+    display: flex;
+    flex-direction: column;
+}
+.auth-text{
+    padding-left: var(--space-3xl);
+    flex: 1;
+    display: flex;
+    align-items: center;
+    /* border:3px solid yellow; */
+}
+
+.auth-log{
+    flex: 1;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    background: rebeccapurple;
+    /* border:3px solid lime; */
+    padding-bottom: var(--space-xl);
+}
+.form{
+    background: var(--bg-card);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-self: center;
+    width: 460px;
+    height: auto;
+    border-radius: var(--radius-lg);
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-xl);
+    padding-left: var(--space-3xl);
+    padding-right: var(--space-3xl);
+}
+.form-field{
+    padding-top: var(--space-xl);
+}
+.form-field label{
+    padding-left: var(--space-sm);
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+}
+.form-field h3{
+}
+.form-field input{
+    display: flex;
+    width: 100%;
+    height: 56px;
+    padding: var(--space-lg);
+    border: 2px solid var(--border-input-color);
+    border-radius: var(--radius-md);
+    color: var(--text-dark);
+    font-size: var(--font-size-md);
+    background: none;
+}
+.error{
+    background:#ffeded;
+    color:#d8000c;
+    padding:12px;
+    border-radius:var(--radius-sm);
+    margin-bottom:20px;
+}
+.auth-field{
+    display: flex;
+    justify-content: center;
+    padding-top: var(--space-xl);
+    align-items: center;
+    flex-direction: row;
+    font-size: var(--font-size-sm);
+}
+.auth-field span{
+    text-wrap: nowrap;
+}
+.line{
+    height: 1px;
+    width: 100%;
+    background: var(--bg-dark-secondary);
+}
+.auth-field p{
+
+}
+.input-wrap{
+    position: relative;
+}
+.input-icon{
+    color: var(--placeholder);
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+.input-wrap input{
+    width: 100%;
+    height: 56px;
+    padding-left: 50px;
+    padding-right: 50px; 
+}
+.icon-eye{
+    display:none;
+}
+.toggle-pass{
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+}
+
+.toggle-pass.show .icon-eye{
+    display:block;
+}
+
+.toggle-pass.show .icon-eye-off{
+    display:none;
+}
+.auth-checkbox{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    padding-top: var(--space-sm);
+    font-size: var(--font-size-sm);
+}
+.auth-left{
+    display: flex;
+    flex-direction: row;   
+    justify-content: center;
+    align-items: center;
+}
+.auth-checkbox label{
+    padding-left: var(--space-md);
+}
+.auth-checkbox p{
+    padding-left: var(--space-sm);
+}
+
+.auth-checkbox a{
+    color: var(--text-main-secondary);
+    text-decoration: none;
+    margin-left: auto;
+}
+
+.btn-login-form{
+    margin-top: var(--space-xl);
+    width: 100%;
+    height: 56px;
+    border-radius: var(--radius-lg);
+    background: var(--bg-main);
+    color: var(--text-light);
+    border: none;
+}
+.btn-form{
+    margin-top: var(--space-xl);
+    width: 100%;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-input-color);
+    background: var(--bg-light);
+    color: var(--text-dark);
+    text-decoration: none;
+    font-size: var(--font-size-md);
+}

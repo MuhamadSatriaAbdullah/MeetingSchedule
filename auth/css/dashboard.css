@@ -1,0 +1,292 @@
+/* ============================================
+   DASHBOARD LAYOUT - reusable untuk semua halaman
+   (Dashboard, Task, Quest Board, Completed, Teams,
+    Rankings, Messages, Settings)
+   ============================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-light);
+  font-family: var(--font-family-main);
+  color: var(--text-dark);
+  margin: 0;
+}
+
+.gmt-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ============================================
+   CONTENT
+   ============================================ */
+.gmt-content {
+  padding: var(--space-2xl);
+}
+
+.gmt-greet-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-xl);
+}
+
+.gmt-greet h1 {
+  font-size: var(--font-size-3xl);
+  margin: 0 0 4px;
+}
+
+.gmt-greet p {
+  font-size: var(--font-size-md);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.gmt-date-badge {
+  background: var(--bg-card);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+}
+
+/* stat cards */
+.gmt-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.gmt-stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-start;
+}
+
+.gmt-stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: var(--bg-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 20px;
+}
+
+.gmt-stat-icon.icon-purple {
+  background: #f1eefe;
+  color: var(--primary);
+}
+.gmt-stat-icon.icon-amber {
+  background: #fef3e2;
+  color: var(--warning);
+}
+.gmt-stat-icon.icon-blue {
+  background: #e8f2ff;
+  color: var(--secondary);
+}
+.gmt-stat-icon.icon-green {
+  background: #e9f9ee;
+  color: var(--success);
+}
+
+.gmt-stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin: 0 0 2px;
+}
+
+.gmt-stat-value {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  margin: 0;
+}
+
+.gmt-stat-sub {
+  font-size: var(--font-size-sm);
+  color: var(--success);
+  margin: 2px 0 0;
+}
+
+/* generic cards */
+.gmt-row-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.gmt-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+}
+
+.gmt-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-md);
+}
+
+.gmt-card-title {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+}
+
+.gmt-card-link {
+  font-size: var(--font-size-sm);
+  color: var(--primary);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* this week's progress */
+.gmt-week-summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.gmt-circle-progress {
+  width: 70px;
+  height: 70px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gmt-circle-progress-inner {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-full);
+  background: var(--bg-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-md);
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.gmt-week-task-count {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+}
+
+.gmt-week-task-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.gmt-days-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-lg);
+}
+
+.gmt-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.gmt-day-check {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-full);
+  background: var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.gmt-day-check.done {
+  background: var(--primary);
+}
+
+.gmt-day-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+/* deadline list */
+.gmt-deadline-item,
+.gmt-task-item {
+  display: flex;
+  gap: var(--space-sm);
+  padding: var(--space-sm) 0;
+  border-top: 1px solid var(--bg-light);
+}
+
+.gmt-deadline-item:first-child,
+.gmt-task-item:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.gmt-deadline-date {
+  background: var(--bg-light);
+  border-radius: var(--radius-sm);
+  padding: var(--space-xs) var(--space-sm);
+  text-align: center;
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  font-weight: 600;
+  min-width: 44px;
+  height: fit-content;
+}
+
+.gmt-item-title {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  margin: 0 0 2px;
+}
+
+.gmt-item-desc {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.gmt-tag {
+  background: var(--bg-light);
+  color: var(--primary);
+  font-size: var(--font-size-sm);
+  padding: 1px 8px;
+  border-radius: var(--radius-full);
+  margin-left: var(--space-xs);
+}
+
+.gmt-more-link {
+  display: inline-block;
+  margin-top: var(--space-sm);
+  font-size: var(--font-size-sm);
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.gmt-task-thumb {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-light);
+  flex-shrink: 0;
+}
